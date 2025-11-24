@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+   @media only screen and (min-width: 768px) {
+            /* For desktop: */
+            .col-1 {
+                width: 8.33%;
+            }
+            .col-2 {
+                width: 16.66%;
+            }
+            .col-3 {
+                width: 25%;
+            }
+            .col-4 {
+                width: 33.33%;
+            }
+            .col-5 {
+                width: 41.66%;
+            }
+            .col-6 {
+                width: 50%;
+            }
+            .col-7 {
+                width: 58.33%;
+            }
+            .col-8 {
+                width: 66.66%;
+            }
+            .col-9 {
+                width: 75%;
+            }
+            .col-10 {
+                width: 83.33%;
+            }
+            .col-11 {
+                width: 91.66%;
+            }
+            .col-12 {
+                width: 100%;
+            }
+        }
+        
+        * {
+            box-sizing: border-box;
+        }
+        
+        .row::after {
+            content: "";
+            clear: both;
+            display: table;
+        }
+        
+        [class*="col-"] {
+            float: left;
+            padding: 15px;
+        }
+
+    .Detall {
+        border: 2px solid greenyellow;
+        text-align: center;
+    }
+
+    .Detail img{
+        width: 50%;
+        
+    }
+
+    .containerfull {
+        width: 100%;
+        margin: auto;
+
+    }
+
+    .header {
+        background-color: rgb(168, 167, 164);
+        text-align: center;
+        padding: 25px;
+    }
+    .buttom{
+        border-radius: 6px;
+        background-color: rgb(109, 167, 21);
+        color: #fff;
+        height: 30px;
+        width: 19;
+    }
+    .buttom :hover{
+       background-color: rgb(69, 105, 15);
+
+    }
+
+     .container {
+        width: 85%;
+        margin: auto;
+
+    }
+
+    .container {
+        width: 85%;
+        margin: auto;
+        text-align: center;
+
+    }
+    .Lisproduct {
+        border: 2px solid blue;
+        width: 200px;
+        text-align: center;
+        padding: 15px;
+        border-radius: 8px;
+        display: inline-block;
+        background-color: aliceblue;
+    }
+    .Lisproduct img {
+        width: 180px;
+    }
+   
+    
+</style>
+<body>
+    <div class="containerfull">
+        <div class="header">
+            <h1>Phone Shop</h1>
+            <b>Shopping cart · iPhone · Samsung · Asus · Black Shark · Google Pixel · Honor · Huawei · Infinix · Nokia · Nothing Phone · OnePlus · Oppo · RealMe · RedMagic ...</b>
+        </div>
+    </div>
+
+
+    <div class="row">
+
+        <div class="col-6 Detail" style="text-align: center;">
+            <img src="17promax.jpg" style="width: 50%; width: 50%; ">
+        </div>
+        <div class="col-6">
+            <h3>Laptop</h3>
+            <Span>IPHONE 17 PRO MAX</Span>
+            <p> iPhone 17 Pro Max is a flagship smartphone featuring a 6.9-inch display, the A19 Pro chip, and a new unibody aluminum design with a vapor chamber for cooling. It has a triple 48MP rear camera system, a 18MP front camera, up to 2TB of storage, and a large battery with enhanced charging speeds. It also runs on iOS 26 and supports new Apple Intelligence features.  </p>
+            <h3>color</h3>
+            <input type="radio" name="color" style="width: 35px; height: 35px; accent-color: rgb(255, 255, 255); filter: drop-shadow(2px 2px 3px rgb(246, 249, 246));" >
+            <input type="radio" name="color" style="width: 35px; height: 35px; accent-color: rgb(228, 91, 6); filter: drop-shadow(2px 2px 3px rgb(217, 72, 5));" >
+            <input type="radio" name="color" style="width: 35px; height: 35px; accent-color: rgb(0, 0, 128); filter: drop-shadow(2px 2px 3px rgb(9, 0, 128));" >
+            <br><br><span>Price:$20</span>
+            <button class="buttom">Add To Case</button>
+            <button class="buttom">Buy Now</button>
+        </div>
+    </div>
+
+    
+    
+
+    <div class="Lisproduct">
+        <a href="#">
+            <span>Iphone 16 pro max</span>
+            <img src="16promax.jpg" alt="">
+            <span class="product">$1700</span>
+        </a>
+    </div>
+    <div class="Lisproduct">
+        <a href="#">
+            <span>Iphone 15 pro max</span>
+            <img src="15-pro-max.jpg" alt="">
+            <span class="product">$1.299</span>
+        </a>
+    </div>
+    <div class="Lisproduct">
+        <a href="#">
+            <span>Iphone 14 pro max</span>
+            <img src="14-pro-max-.jpg" alt="">
+            <span class="product">$1.100</span>
+        </a>
+    </div>
+<div class="Lisproduct">
+        <a href="#">
+            <span>Iphone 13 pro max</span>
+            <img src="13-pro-max.jpg" alt="">
+            <span class="product">$1000</span>
+        </a>
+    </div>
+    <div class="Lisproduct">
+        <a href="#">
+            <span>Iphone 12 pro max</span>
+            <img src="12-pro-max-.jpg" alt="">
+            <span class="product">$900</span>
+        </a>
+    </div>
+    <div class="Lisproduct">
+        <a href="#">
+            <span>Iphone 11 pro max</span>
+            <img src="iphone-11-pro.jpg" alt="">
+            <span class="product">$195</span>
+        </a>
+    </div><div class="Lisproduct">
+        <a href="#">
+            <span>Iphone Xs max</span>
+            <img src="xs-max-new1.jpg" alt="">
+            <span class="product">$180</span>
+        </a>
+    </div>
+    <div class="Lisproduct">
+        <a href="#">
+            <span>Iphone 7 plus</span>
+            <img src="7-plus-r2.jpg" alt="">
+            <span class="product">$98</span>
+        </a>
+    </div>
+    <div class="Lisproduct">
+        <a href="#">
+            <span>Iphone 6 plus</span>
+            <img src="6-plus2.jpg" alt="">
+            <span class="product">$50</span>
+        </a>
+    </div><div class="Lisproduct">
+        <a href="#">
+            <span>Iphone 5 s</span>
+            <img src="5s-ofic.jpg" alt="">
+            <span class="product">$25</span>
+        </a>
+    </div>
+    <div class="Lisproduct">
+        <a href="#">
+            <span>iphone 4 s</span>
+            <img src="4s-new.jpg" alt="">
+            <span class="product">$15</span>
+        </a>
+    </div>
+    <div class="Lisproduct">
+        <a href="#">
+            <span>iphoe 3 gs</span>
+            <img src="3gs-ofic.jpg" alt="">
+            <span class="product">$10</span>
+        </a>
+    </div>
+    <div class="Lisproduct">
+        <a href="#">
+            <span>iphone se </span>
+            <img src="se-2020.jpg" alt="">
+            <span class="product">$9</span>
+        </a>
+    </div>
+    <div class="Lisproduct">
+        <a href="#">
+            <span>Oppo F9 pro</span>
+            <img src="oppo-f9.jpg" alt="">
+            <span class="product">$1.9999</span>
+        </a>
+    </div>
+</body>
+</html>
